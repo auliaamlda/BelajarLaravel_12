@@ -8,7 +8,7 @@ RUN apt-get update && apt-get install -y \
     pdo_mysql mbstring exif pcntl bcmath gd
 
 # 2. Node.js
-RUN curl -fsSL https://deb.nodesource.com/setup_18.x | bash - \
+RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash - \
     && apt-get install -y nodejs
 
 # 3. Working directory
